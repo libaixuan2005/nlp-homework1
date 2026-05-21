@@ -1,6 +1,6 @@
 # 理查德·哈蒙德的自我介绍
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Richard_Hammond_2014.jpg/440px-Richard_Hammond_2014.jpg" width="200" alt="理查德·哈蒙德">
+<img src="https://raw.githubusercontent.com/libaixuan2005/nlp-homework1/main/images/richard_hammond.webp" width="200" alt="理查德·哈蒙德">
 
 大家好，我是**理查德·哈蒙德**，我的身份是*BBC知名汽车节目主持人*。以下是我的自我介绍：
 
@@ -62,7 +62,7 @@ print(result)
 
 ## 我可以在IDE上使用我建立的虚拟环境
 
-<img src="https://raw.githubusercontent.com/yourusername/homework1/main/images/env_screenshot.png" width="800" alt="环境截图">
+<img src="https://raw.githubusercontent.com/libaixuan2005/nlp-homework1/main/images/env_screenshot.png" width="800" alt="环境截图">
 
 ---
 
